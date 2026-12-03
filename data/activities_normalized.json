@@ -19277,5 +19277,31 @@
     "start_date_local": "2026-11-27T08:10:29Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 19290.8,
+    "elevation_gain": 269.0,
+    "id": "21203897220",
+    "moving_time": 3378.0,
+    "name": "First \u201csteep grades\u201d by BTRT!",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-02T06:51:10Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21209447047",
+    "moving_time": 3509.0,
+    "name": "all this endurance racing has made me so weak",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-02T16:59:53Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

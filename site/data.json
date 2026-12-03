@@ -10380,6 +10380,20 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 6,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 16,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20234,6 +20248,15 @@
           "distance": 14074.1,
           "elevation_gain": 238.0,
           "moving_time": 2540.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21203897220"
+          ],
+          "count": 1,
+          "distance": 19290.8,
+          "elevation_gain": 269.0,
+          "moving_time": 3378.0
         }
       },
       "RockClimbing": {
@@ -22672,6 +22695,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1468.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21209447047"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3509.0
         }
       },
       "Workout": {
@@ -22687,7 +22719,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:51:15.764769+00:00",
+  "generated_at": "2026-12-03T17:01:03.795657+00:00",
   "other_bucket": "OtherSports",
   "repo": "valavalkar/git-sweaty",
   "source": "strava",
