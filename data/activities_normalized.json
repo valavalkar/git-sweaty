@@ -19303,5 +19303,31 @@
     "start_date_local": "2026-12-02T16:59:53Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 8579.8,
+    "elevation_gain": 56.0,
+    "id": "21216578047",
+    "moving_time": 3160.0,
+    "name": "running over to Dawn to see if BTRT can come tomorrow",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-03T08:26:15Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 8662.7,
+    "elevation_gain": 86.0,
+    "id": "21228233052",
+    "moving_time": 3130.0,
+    "name": "dawn at dawn with btrt",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T06:59:23Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
