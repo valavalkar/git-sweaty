@@ -19342,5 +19342,18 @@
     "start_date_local": "2026-12-06T07:15:07Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21289777136",
+    "moving_time": 3095.0,
+    "name": "quick tonal workout before heading to airport",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-09T12:00:08Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
