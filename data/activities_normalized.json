@@ -19355,5 +19355,18 @@
     "start_date_local": "2026-12-09T12:00:08Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 31448.9,
+    "elevation_gain": 397.0,
+    "id": "21299330556",
+    "moving_time": 6151.0,
+    "name": "How did my bagel and Vietnamese coffee come out to $31",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-10T06:28:47Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
