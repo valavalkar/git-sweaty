@@ -19368,5 +19368,18 @@
     "start_date_local": "2026-12-10T06:28:47Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 8155.0,
+    "elevation_gain": 52.0,
+    "id": "21310591364",
+    "moving_time": 3038.0,
+    "name": "PARENTS came to BTRT \ud83e\udd79\ud83e\udd79",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-11T07:20:31Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
