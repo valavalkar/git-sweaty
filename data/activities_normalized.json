@@ -19381,5 +19381,18 @@
     "start_date_local": "2026-12-11T07:20:31Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 7096.8,
+    "elevation_gain": 44.0,
+    "id": "21335973064",
+    "moving_time": 2660.0,
+    "name": "THANKS HYC AND ALICE for the new running shirt!! \ud83e\udef6\ud83e\udd79",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T10:44:16Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
