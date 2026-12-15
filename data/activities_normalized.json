@@ -19394,5 +19394,18 @@
     "start_date_local": "2026-12-13T10:44:16Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 8849.1,
+    "elevation_gain": 76.0,
+    "id": "21349741587",
+    "moving_time": 2921.0,
+    "name": "no one should ever ask me to pace them, I am terrible at this",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-14T19:02:09Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
