@@ -19407,5 +19407,18 @@
     "start_date_local": "2026-12-14T19:02:09Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21361945026",
+    "moving_time": 4897.0,
+    "name": "come to the greatest party San Francisco has ever seen. January 9th",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-15T19:32:01Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
