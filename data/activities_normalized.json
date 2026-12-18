@@ -19420,5 +19420,18 @@
     "start_date_local": "2026-12-15T19:32:01Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 5627.0,
+    "elevation_gain": 33.0,
+    "id": "21387615880",
+    "moving_time": 2361.0,
+    "name": "Btrt in what can only be described as god\u2019s country",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-18T04:46:59Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

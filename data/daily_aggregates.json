@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:30:38.490219+00:00",
+  "generated_at": "2026-12-18T19:29:03.986163+00:00",
   "years": {
     "1989": {
       "Workout": {
@@ -11771,6 +11771,15 @@
           "distance": 8849.1,
           "elevation_gain": 76.0,
           "moving_time": 2921.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21387615880"
+          ],
+          "count": 1,
+          "distance": 5627.0,
+          "elevation_gain": 33.0,
+          "moving_time": 2361.0
         }
       },
       "Swim": {
