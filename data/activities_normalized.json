@@ -19433,5 +19433,18 @@
     "start_date_local": "2026-12-18T04:46:59Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 4145.8,
+    "elevation_gain": 881.0,
+    "id": "21404926018",
+    "moving_time": 1991.0,
+    "name": "my hourly rate is $150/hr",
+    "raw_activity_type": "AlpineSki",
+    "raw_type": "AlpineSki",
+    "start_date_local": "2026-12-19T11:27:16Z",
+    "type": "AlpineSki",
+    "year": 2026
   }
 ]
