@@ -19459,5 +19459,18 @@
     "start_date_local": "2026-12-21T19:41:17Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 5311.6,
+    "elevation_gain": 3.0,
+    "id": "21444260370",
+    "moving_time": 1907.0,
+    "name": "thought it would be funny to run circles around this city center lake",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-22T18:41:02Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
