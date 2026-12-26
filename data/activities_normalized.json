@@ -19485,5 +19485,18 @@
     "start_date_local": "2026-12-23T07:09:21Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 10566.7,
+    "elevation_gain": 177.0,
+    "id": "21468735312",
+    "moving_time": 4119.0,
+    "name": "a very btrt Christmas",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T07:51:50Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
