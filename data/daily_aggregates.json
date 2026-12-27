@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:16:13.525312+00:00",
+  "generated_at": "2026-12-27T19:25:59.359643+00:00",
   "years": {
     "1989": {
       "Workout": {
@@ -9879,6 +9879,15 @@
           "distance": 31448.9,
           "elevation_gain": 397.0,
           "moving_time": 6151.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21488336567"
+          ],
+          "count": 1,
+          "distance": 87798.3,
+          "elevation_gain": 273.0,
+          "moving_time": 16347.0
         }
       },
       "RockClimbing": {

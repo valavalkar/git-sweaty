@@ -19498,5 +19498,18 @@
     "start_date_local": "2026-12-25T07:51:50Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 87798.3,
+    "elevation_gain": 273.0,
+    "id": "21488336567",
+    "moving_time": 16347.0,
+    "name": "this ride was designed to break me, and honestly it did",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-26T09:31:31Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
