@@ -19511,5 +19511,31 @@
     "start_date_local": "2026-12-26T09:31:31Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 5227.4,
+    "elevation_gain": 29.7,
+    "id": "21516377461",
+    "moving_time": 1415.0,
+    "name": "we out here in the places you can't pronounce",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-29T08:05:00Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 5080.6,
+    "elevation_gain": 42.0,
+    "id": "21526794312",
+    "moving_time": 2315.0,
+    "name": "on mom hours",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T05:31:55Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
