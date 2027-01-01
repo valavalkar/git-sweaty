@@ -23007,7 +23007,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T21:11:41.595079+00:00",
+  "generated_at": "2027-01-01T21:34:30.677387+00:00",
   "other_bucket": "OtherSports",
   "repo": "valavalkar/git-sweaty",
   "source": "strava",
@@ -23138,6 +23138,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
